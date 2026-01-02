@@ -1,4 +1,4 @@
-const API_KEY= "4d2ecf85ae19289353a2c71120583948"
+const API_KEY= import.meta.env.VITE_APIKEY
 const BASE_URL = "https://api.themoviedb.org/3"
 
 
