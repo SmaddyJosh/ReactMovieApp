@@ -5,11 +5,11 @@ function Favorite() {
 
     const { favorites } = useMovieContext()
 
-    if (favorites) {
+    if (favorites && favorites.length > 0) {
         return (
             <div className="favorites">
                 <h2>Your favorites</h2>
-                <div className="movies-grid">
+                <div className="favorites-list">
                     {favorites.map(movie =>
                     (<MovieCard movie={movie} key={movie.id} />
                     ))}
